@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">AAM HomeCare</string>
+    <string name="brand_tagline">PRIVATE RESIDENCE &amp; APPLIANCE CONCIERGE</string>
+    <string name="workspace_customer">Customer</string>
+    <string name="workspace_technician">Technician</string>
+    <string name="sync_live">Live Sync</string>
+    <string name="sync_offline">Offline Queue</string>
+    <string name="sync_dual_view">Dual View</string>
+    <string name="nav_concierge">Concierge</string>
+    <string name="nav_track">Track</string>
+    <string name="nav_book">Book</string>
+    <string name="nav_history">History &amp; Pay</string>
+    <string name="nav_jobs">Jobs</string>
+    <string name="nav_checklist">Service</string>
+    <string name="nav_parts">Parts</string>
+    <string name="nav_performance">Performance</string>
+    <string name="hero_welcome">Good afternoon, Residence 4B</string>
+    <string name="hero_subtitle">White-glove diagnostics, preventative calibration, and live field dispatch.</string>
+    <string name="action_book_concierge">Request Specialist</string>
+    <string name="action_track_live">View Live Dispatch</string>
+    <string name="action_pay_now">Settle Digital Invoice</string>
+    <string name="action_sync_now">Sync Offline Queue</string>
+    <string name="cd_hero_residence">Luxury smart kitchen and residence interior</string>
+    <string name="cd_tech_avatar">Master HomeCare Technician portrait</string>
+    <string name="cd_appliance_suite">Built-in luxury appliance suite</string>
+</resources>
